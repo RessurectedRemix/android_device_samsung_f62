@@ -15,9 +15,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_f62.mk
+    $(LOCAL_DIR)/rr_f62.mk
 
 COMMON_LUNCH_CHOICES := \
-    infinity_f62-eng \
-    infinity_f62-user \
-    infinity_f62-userdebug
+    rr_f62-eng \
+    rr_f62-user \
+    rr_f62-userdebug
