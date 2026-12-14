@@ -28,9 +28,6 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(b'ro.factory.factory_binary', b'ro.vendor.factory_binary\x00'),
     'vendor/firmware/nvram.txt_CS01_semco_b1': blob_fixup()
         .regex_replace('disable_11ax=1', 'disable_11ax=0'),
-    'vendor/lib64/libexynoscamera3.so': blob_fixup()
-        .add_needed('libshim_camera.so')
-        .sig_replace('CC 02 20 36', '1F 20 03 D5'),
     (
         'vendor/lib/sensors.sensorhub.so',
         'vendor/lib64/sensors.sensorhub.so',

@@ -26,10 +26,6 @@ vendor/firmware/bcm4375B1_murata.hcd
 vendor/firmware/bcm4375B1_semco.hcd
 vendor/firmware/bcm4375B1_semco_sem.hcd
 
-## Camera
-vendor/lib64/hw/camera.exynos9825.so
-vendor/lib64/libexynoscamera3.so
-
 ## Camera Firmware
 vendor/firmware/fimc_is_fw_mcu.bin
 vendor/firmware/fimc_is_lib.bin
