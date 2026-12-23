@@ -31,5 +31,9 @@ TARGET_KERNEL_CONFIG := exynos9820-f62_defconfig
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 
+## SELinux
+# Samsung's A55 RIL still uses persist.ril.* for modem state.
+BUILD_BROKEN_VENDOR_PROPERTY_NAMESPACE := true
+
 ## Vibrator
 $(call soong_config_set_bool,samsungVibratorVars,duration_amplitude,true)
