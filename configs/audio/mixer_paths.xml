@@ -186,7 +186,6 @@
 
 	<ctl name="HPOUT2 DRE Switch" value="1" />
 	<ctl name="HPOUT2 EDRE Switch" value="1" />
-	<ctl name="HPOUT2 Internal Ground Switch" value="0" />
 
 	<!-- For Input Mic control configuration -->
 	<ctl name="Sample Rate 2" value="48kHz" />
@@ -1348,7 +1347,6 @@
 		<ctl name="HPOUT2 EDRE Switch" value="0" />
 		<ctl name="Output Ramp Up" value="8ms/6dB" />
 		<ctl name="ABOX Sound Type" value="HEADSET" />
-		<ctl name="HPOUT2 Internal Ground Switch" value="1" />
 	</path>
 
 	<path name="incall_nb-headphone">
