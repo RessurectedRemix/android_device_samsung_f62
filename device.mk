@@ -14,6 +14,10 @@
 # limitations under the License.
 #
 
+# Thermal, must come before the common tree: the first copy of a file wins
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/thermal/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json
+
 # Inherit from the common tree
 $(call inherit-product, device/samsung/exynos9820-common/exynos9825-r.mk)
 
