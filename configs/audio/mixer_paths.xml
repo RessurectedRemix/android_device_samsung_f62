@@ -1679,7 +1679,7 @@
 	<path name="fm_radio-usb-headset">
 		<path name="route-uaif2-to-nsrc6" />
 		<path name="route-nsrc6-to-wdma7" />
-		<path name="route-fm_radio-comp-pipeline" />
+		<path name="route-fmradio-comp-pipeline" />
 		<path name="route-sifs0-to-nsrc5" />
 		<path name="route-nsrc5-to-wdma6" />
 		<path name="route-wdma6-to-usboutcom" />
@@ -1690,7 +1690,7 @@
 	<path name="fm_radio-bt-a2dp-headphone">
 		<path name="route-uaif2-to-nsrc6" />
 		<path name="route-nsrc6-to-wdma7" />
-		<path name="route-fm_radio-comp-pipeline" />
+		<path name="route-fmradio-comp-pipeline" />
 		<path name="route-sifs0-to-nsrc4" />
 		<path name="route-nsrc4-to-wdma5" />
 		<path name="route-wdma5-to-a2dpcom-to-rdma6" />
@@ -1714,7 +1714,7 @@
 		<path name="route-sifm6-autoconfig" />
 		<path name="route-usbincom-to-rdma10" />
 
-		<path name="route-fm_radio-comp-pipeline" />
+		<path name="route-fmradio-comp-pipeline" />
 		<path name="route-sifs0-to-nsrc2" />
 		<path name="route-nsrc2-to-wdma3" />
 		<path name="route-uaif1-to-nsrc3" />
@@ -1740,7 +1740,7 @@
 		<path name="route-nsrc6-to-wdma7" />
 		<path name="route-sifs3-autoconfig" />
 		<path name="route-sifm6-autoconfig" />
-		<path name="route-fm_radio-comp-pipeline" />
+		<path name="route-fmradio-comp-pipeline" />
 		<path name="route-sifs0-to-nsrc4" />
 		<path name="route-nsrc4-to-wdma5" />
 		<path name="route-wdma5-to-a2dpcom-to-rdma6" />
